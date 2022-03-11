@@ -1,0 +1,8 @@
+		"symfony/deprecation-contracts": "^2.1",
+		"symfony/event-dispatcher-contracts": "^2",
+		"symfony/http-foundation": "^5.0",
+		"symfony/property-info": "^5.0",
+		"symfony/string": "^5.0",
+		"symfony/translation": "^5.0",
+		"symfony/translation-contracts": "^2.0|^5.0",
+		"symfony/var-dumper": "^5.0",
